@@ -1,0 +1,5 @@
+*.py >> .gitignore
+cat .gitignore
+
+git add prueba.py
+echo *.py

@@ -3,3 +3,4 @@ cat .gitignore
 
 git add prueba.py
 echo *.py
+*.py
